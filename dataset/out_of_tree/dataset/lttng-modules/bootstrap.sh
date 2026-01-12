@@ -1,0 +1,59 @@
+#!/bin/bash
+set -e
+
+insmod lttng-wrapper.ko
+insmod lttng-clock.ko
+insmod lttng-counter.ko
+insmod lttng-lib-ring-buffer.ko
+insmod lttng-statedump.ko
+insmod lttng-tracer.ko
+insmod lttng-ring-buffer-client-discard.ko
+insmod lttng-ring-buffer-client-overwrite.ko
+insmod lttng-ring-buffer-metadata-client.ko
+insmod lttng-ring-buffer-client-mmap-discard.ko
+insmod lttng-ring-buffer-client-mmap-overwrite.ko
+insmod lttng-ring-buffer-metadata-mmap-client.ko
+insmod lttng-ring-buffer-event-notifier-client.ko
+insmod lttng-counter-client-percpu-32-modular.ko
+insmod lttng-counter-client-percpu-64-modular.ko
+insmod lttng-probe-9p.ko
+insmod lttng-probe-asoc.ko
+insmod lttng-probe-block.ko
+insmod lttng-probe-btrfs.ko
+insmod lttng-probe-compaction.ko
+insmod lttng-probe-dma-fence.ko
+insmod lttng-probe-ext4.ko
+insmod lttng-probe-gpio.ko
+insmod lttng-probe-i2c.ko
+insmod lttng-probe-irq.ko
+insmod lttng-probe-jbd2.ko
+insmod lttng-probe-kmem.ko
+insmod lttng-probe-kvm.ko
+insmod lttng-probe-kvm-x86.ko
+insmod lttng-probe-kvm-x86-mmu.ko
+insmod lttng-probe-module.ko
+insmod lttng-probe-napi.ko
+insmod lttng-probe-net.ko
+insmod lttng-probe-power.ko
+insmod lttng-probe-printk.ko
+insmod lttng-probe-rcu.ko
+insmod lttng-probe-regmap.ko
+insmod lttng-probe-regulator.ko
+insmod lttng-probe-sched.ko
+insmod lttng-probe-scsi.ko
+insmod lttng-probe-signal.ko
+insmod lttng-probe-skb.ko
+insmod lttng-probe-sock.ko
+insmod lttng-probe-statedump.ko
+insmod lttng-probe-sunrpc.ko
+insmod lttng-probe-timer.ko
+insmod lttng-probe-udp.ko
+insmod lttng-probe-vmscan.ko
+insmod lttng-probe-workqueue.ko
+insmod lttng-probe-writeback.ko
+insmod lttng-probe-x86-exceptions.ko
+insmod lttng-probe-x86-irq-vectors.ko
+
+cp -r lttng-tools/usr/local/* /usr/local/
+ldconfig
+lttng-sessiond --daemonize

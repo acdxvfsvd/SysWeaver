@@ -1,0 +1,10 @@
+# SPDX-FileCopyrightText: 2024 EfficiOS Inc.
+#
+# SPDX-License-Identifier: GPL-2.0-only OR LGPL-2.1-only
+[gerrit]
+host=review.lttng.org
+port=29418
+project=lttng-modules.git
+defaultbranch=master
+defaultremote=review
+defaultrebase=0

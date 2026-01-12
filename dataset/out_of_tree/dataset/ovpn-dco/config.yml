@@ -1,0 +1,7 @@
+project: ovpn-dco
+type: out_of_tree
+description: OpenVPN Data Channel Offload moves the OpenVPN data path into the kernel, exposing a netlink-managed tunnel interface for lower-latency VPN transport.
+kernel_path: /path/to/linux-6.8/vmlinux
+bzImage_path: /path/to/linux-6.8/arch/x86/boot/bzImage
+subsystem_path: /path/to/ovpn-dco-master
+util_path: /path/to/ovpn-dco-master/tests

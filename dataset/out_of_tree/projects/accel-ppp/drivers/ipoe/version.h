@@ -1,0 +1,1 @@
+#define ACCEL_PPP_VERSION "1.13.0"

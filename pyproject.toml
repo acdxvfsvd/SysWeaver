@@ -1,0 +1,21 @@
+[project]
+name = "fuzzagent"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "clang>18,<19",
+    "langchain-openai>=0.3.30",
+    "langchain[anthropic]>=0.3.27",
+    "langgraph>=0.5.4",
+    "langsmith>=0.4.8",
+    "litellm",
+    "logfire[httpx]>=3.24.0",
+    "openai-agents[litellm]>=0.2.3",
+    "pandas>=2.3.1",
+    "paramiko>=3.5.1",
+    "plotly>=6.2.0",
+    "qemu-qmp>=0.0.3",
+]
+

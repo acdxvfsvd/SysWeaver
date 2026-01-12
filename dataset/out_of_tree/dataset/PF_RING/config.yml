@@ -1,0 +1,7 @@
+project: PF_RING
+type: out_of_tree
+description: PF_RING is a high-speed packet capture framework that dramatically improves network throughput by processing packets in a circular memory ring, significantly reducing the CPU overhead and context switches associated with the standard Linux network stack.
+kernel_path: /path/to/linux-6.8/vmlinux
+bzImage_path: /path/to/linux-6.8/arch/x86/boot/bzImage
+subsystem_path: /path/to/PF_RING
+util_path: /path/to/PF_RING/userland/lib

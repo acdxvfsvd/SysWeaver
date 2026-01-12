@@ -1,0 +1,7 @@
+project: acpi_call
+type: out_of_tree
+description: acpi_call exposes a simple interface for invoking arbitrary ACPI methods from user space, commonly used for laptop power and thermal workarounds.
+kernel_path: /path/to/linux-6.8/vmlinux
+bzImage_path: /path/to/linux-6.8/arch/x86/boot/bzImage
+subsystem_path: /path/to/acpi_call
+util_path: /path/to/acpi_call/examples

@@ -1,0 +1,7 @@
+project: knem
+type: out_of_tree
+description: KNEM accelerates intra-node MPI traffic via a /dev/knem character device, enabling high-speed userland buffer transfers without hardware dependencies.
+kernel_path: /path/to/linux-6.8/vmlinux
+bzImage_path: /path/to/linux-6.8/arch/x86/boot/bzImage
+subsystem_path: /path/to/knem-latest
+util_path: /path/to/knem-latest/tools

@@ -1,0 +1,11 @@
+Subsystem,Util
+caif_stream,oFono https://github.com/rilmodem/ofono 
+l2tp_ip6,iproute2 l2tp https://github.com/iproute2/iproute2 OpenL2TP https://github.com/Distrotech/openl2tp 
+llc_ui,netsniff-ng https://github.com/netsniff-ng/netsniff-ng 
+mptcp,mptcpd https://github.com/multipath-tcp/mptcpd iproute2 ss
+packet,tcpdump https://github.com/the-tcpdump-group/tcpdump netsniff-ng
+phonet_dgram,oFono libisi
+pppol2tp,pppd + pppol2tp https://github.com/ppp-project/ppp xl2tpd https://github.com/xelerance/xl2tpd
+rds,rds-tools https://github.com/oracle/rds-tools 
+rfcomm_sock,bluez rfcomm https://github.com/bluez/bluez 
+sco_sock,bluez sco-tester https://github.com/bluez/bluez 

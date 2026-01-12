@@ -1,0 +1,7 @@
+project: aufs
+type: out_of_tree
+description: aufs is a kernel module that provides a filesystem that allows you to mount multiple filesystems on top of each other.
+kernel_path: /path/to/linux-6.8-aufs/vmlinux
+bzImage_path: /path/to/linux-6.8-aufs/arch/x86/boot/bzImage
+subsystem_path: /path/to/aufs-standalone
+util_path: /path/to/aufs-aufs-util

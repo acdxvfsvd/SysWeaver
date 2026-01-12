@@ -1,0 +1,5 @@
+device_change
+resource_change_role
+resource_exists
+device_exists diskless 1
+initial_state_done

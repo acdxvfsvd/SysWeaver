@@ -1,0 +1,763 @@
+/* include/config.h.in.  Generated from configure.ac by autoheader.  */
+
+/* Location of the babeltrace2 viewer executable. */
+#undef CONFIG_BABELTRACE2_BIN
+
+/* Location of the babeltrace viewer executable. */
+#undef CONFIG_BABELTRACE_BIN
+
+/* CMD_DESCR_ADD_CONTEXT */
+#undef CONFIG_CMD_DESCR_ADD_CONTEXT
+
+/* CMD_DESCR_ADD_TRIGGER */
+#undef CONFIG_CMD_DESCR_ADD_TRIGGER
+
+/* CMD_DESCR_CLEAR */
+#undef CONFIG_CMD_DESCR_CLEAR
+
+/* CMD_DESCR_CREATE */
+#undef CONFIG_CMD_DESCR_CREATE
+
+/* CMD_DESCR_DESTROY */
+#undef CONFIG_CMD_DESCR_DESTROY
+
+/* CMD_DESCR_DISABLE_CHANNEL */
+#undef CONFIG_CMD_DESCR_DISABLE_CHANNEL
+
+/* CMD_DESCR_DISABLE_EVENT */
+#undef CONFIG_CMD_DESCR_DISABLE_EVENT
+
+/* CMD_DESCR_DISABLE_ROTATION */
+#undef CONFIG_CMD_DESCR_DISABLE_ROTATION
+
+/* CMD_DESCR_ENABLE_CHANNEL */
+#undef CONFIG_CMD_DESCR_ENABLE_CHANNEL
+
+/* CMD_DESCR_ENABLE_EVENT */
+#undef CONFIG_CMD_DESCR_ENABLE_EVENT
+
+/* CMD_DESCR_ENABLE_ROTATION */
+#undef CONFIG_CMD_DESCR_ENABLE_ROTATION
+
+/* CMD_DESCR_HELP */
+#undef CONFIG_CMD_DESCR_HELP
+
+/* CMD_DESCR_LIST */
+#undef CONFIG_CMD_DESCR_LIST
+
+/* CMD_DESCR_LIST_TRIGGERS */
+#undef CONFIG_CMD_DESCR_LIST_TRIGGERS
+
+/* CMD_DESCR_LOAD */
+#undef CONFIG_CMD_DESCR_LOAD
+
+/* CMD_DESCR_RECLAIM_MEMORY */
+#undef CONFIG_CMD_DESCR_RECLAIM_MEMORY
+
+/* CMD_DESCR_REGENERATE */
+#undef CONFIG_CMD_DESCR_REGENERATE
+
+/* CMD_DESCR_REMOVE_TRIGGER */
+#undef CONFIG_CMD_DESCR_REMOVE_TRIGGER
+
+/* CMD_DESCR_ROTATE */
+#undef CONFIG_CMD_DESCR_ROTATE
+
+/* CMD_DESCR_SAVE */
+#undef CONFIG_CMD_DESCR_SAVE
+
+/* CMD_DESCR_SET_SESSION */
+#undef CONFIG_CMD_DESCR_SET_SESSION
+
+/* CMD_DESCR_SNAPSHOT */
+#undef CONFIG_CMD_DESCR_SNAPSHOT
+
+/* CMD_DESCR_START */
+#undef CONFIG_CMD_DESCR_START
+
+/* CMD_DESCR_STATUS */
+#undef CONFIG_CMD_DESCR_STATUS
+
+/* CMD_DESCR_STOP */
+#undef CONFIG_CMD_DESCR_STOP
+
+/* CMD_DESCR_TRACK */
+#undef CONFIG_CMD_DESCR_TRACK
+
+/* CMD_DESCR_UNTRACK */
+#undef CONFIG_CMD_DESCR_UNTRACK
+
+/* CMD_DESCR_VERSION */
+#undef CONFIG_CMD_DESCR_VERSION
+
+/* CMD_DESCR_VIEW */
+#undef CONFIG_CMD_DESCR_VIEW
+
+/* Location of the 32-bit consumerd executable. */
+#undef CONFIG_CONSUMERD32_BIN
+
+/* Search for consumerd 32-bit libraries in this location. */
+#undef CONFIG_CONSUMERD32_LIBDIR
+
+/* Location of the 64-bit consumerd executable */
+#undef CONFIG_CONSUMERD64_BIN
+
+/* Search for consumerd 64-bit libraries in this location. */
+#undef CONFIG_CONSUMERD64_LIBDIR
+
+/* DEFAULT_AGENT_BIND_ADDRESS */
+#undef CONFIG_DEFAULT_AGENT_BIND_ADDRESS
+
+/* DEFAULT_AGENT_TCP_PORT_RANGE_BEGIN */
+#undef CONFIG_DEFAULT_AGENT_TCP_PORT_RANGE_BEGIN
+
+/* DEFAULT_AGENT_TCP_PORT_RANGE_END */
+#undef CONFIG_DEFAULT_AGENT_TCP_PORT_RANGE_END
+
+/* DEFAULT_APP_SOCKET_RW_TIMEOUT */
+#undef CONFIG_DEFAULT_APP_SOCKET_RW_TIMEOUT
+
+/* DEFAULT_CHANNEL_SUBBUF_SIZE */
+#undef CONFIG_DEFAULT_CHANNEL_SUBBUF_SIZE
+
+/* DEFAULT_CHANNEL_TRACEFILE_COUNT */
+#undef CONFIG_DEFAULT_CHANNEL_TRACEFILE_COUNT
+
+/* DEFAULT_CHANNEL_TRACEFILE_SIZE */
+#undef CONFIG_DEFAULT_CHANNEL_TRACEFILE_SIZE
+
+/* DEFAULT_EVENT_NOTIFIER_ERROR_COUNT_MAP_SIZE */
+#undef CONFIG_DEFAULT_EVENT_NOTIFIER_ERROR_COUNT_MAP_SIZE
+
+/* DEFAULT_KERNEL_CHANNEL_BLOCKING_TIMEOUT */
+#undef CONFIG_DEFAULT_KERNEL_CHANNEL_BLOCKING_TIMEOUT
+
+/* DEFAULT_KERNEL_CHANNEL_LIVE_TIMER */
+#undef CONFIG_DEFAULT_KERNEL_CHANNEL_LIVE_TIMER
+
+/* DEFAULT_KERNEL_CHANNEL_MONITOR_TIMER */
+#undef CONFIG_DEFAULT_KERNEL_CHANNEL_MONITOR_TIMER
+
+/* DEFAULT_KERNEL_CHANNEL_READ_TIMER */
+#undef CONFIG_DEFAULT_KERNEL_CHANNEL_READ_TIMER
+
+/* DEFAULT_KERNEL_CHANNEL_SUBBUF_NUM */
+#undef CONFIG_DEFAULT_KERNEL_CHANNEL_SUBBUF_NUM
+
+/* DEFAULT_KERNEL_CHANNEL_SUBBUF_SIZE */
+#undef CONFIG_DEFAULT_KERNEL_CHANNEL_SUBBUF_SIZE
+
+/* DEFAULT_KERNEL_CHANNEL_SWITCH_TIMER */
+#undef CONFIG_DEFAULT_KERNEL_CHANNEL_SWITCH_TIMER
+
+/* DEFAULT_LTTNG_LIVE_TIMER */
+#undef CONFIG_DEFAULT_LTTNG_LIVE_TIMER
+
+/* DEFAULT_METADATA_CACHE_SIZE */
+#undef CONFIG_DEFAULT_METADATA_CACHE_SIZE
+
+/* DEFAULT_METADATA_READ_TIMER */
+#undef CONFIG_DEFAULT_METADATA_READ_TIMER
+
+/* DEFAULT_METADATA_SUBBUF_NUM */
+#undef CONFIG_DEFAULT_METADATA_SUBBUF_NUM
+
+/* DEFAULT_METADATA_SUBBUF_SIZE */
+#undef CONFIG_DEFAULT_METADATA_SUBBUF_SIZE
+
+/* DEFAULT_METADATA_SWITCH_TIMER */
+#undef CONFIG_DEFAULT_METADATA_SWITCH_TIMER
+
+/* DEFAULT_NETWORK_CONTROL_BIND_ADDRESS */
+#undef CONFIG_DEFAULT_NETWORK_CONTROL_BIND_ADDRESS
+
+/* DEFAULT_NETWORK_CONTROL_PORT */
+#undef CONFIG_DEFAULT_NETWORK_CONTROL_PORT
+
+/* DEFAULT_NETWORK_DATA_BIND_ADDRESS */
+#undef CONFIG_DEFAULT_NETWORK_DATA_BIND_ADDRESS
+
+/* DEFAULT_NETWORK_DATA_PORT */
+#undef CONFIG_DEFAULT_NETWORK_DATA_PORT
+
+/* DEFAULT_NETWORK_RELAYD_CTRL_MAX_PAYLOAD_SIZE */
+#undef CONFIG_DEFAULT_NETWORK_RELAYD_CTRL_MAX_PAYLOAD_SIZE
+
+/* DEFAULT_NETWORK_VIEWER_BIND_ADDRESS */
+#undef CONFIG_DEFAULT_NETWORK_VIEWER_BIND_ADDRESS
+
+/* DEFAULT_NETWORK_VIEWER_PORT */
+#undef CONFIG_DEFAULT_NETWORK_VIEWER_PORT
+
+/* DEFAULT_ROTATE_PENDING_TIMER */
+#undef CONFIG_DEFAULT_ROTATE_PENDING_TIMER
+
+/* DEFAULT_UST_PID_CHANNEL_BLOCKING_TIMEOUT */
+#undef CONFIG_DEFAULT_UST_PID_CHANNEL_BLOCKING_TIMEOUT
+
+/* DEFAULT_UST_PID_CHANNEL_LIVE_TIMER */
+#undef CONFIG_DEFAULT_UST_PID_CHANNEL_LIVE_TIMER
+
+/* DEFAULT_UST_PID_CHANNEL_MONITOR_TIMER */
+#undef CONFIG_DEFAULT_UST_PID_CHANNEL_MONITOR_TIMER
+
+/* DEFAULT_UST_PID_CHANNEL_READ_TIMER */
+#undef CONFIG_DEFAULT_UST_PID_CHANNEL_READ_TIMER
+
+/* DEFAULT_UST_PID_CHANNEL_SUBBUF_NUM */
+#undef CONFIG_DEFAULT_UST_PID_CHANNEL_SUBBUF_NUM
+
+/* DEFAULT_UST_PID_CHANNEL_SUBBUF_SIZE */
+#undef CONFIG_DEFAULT_UST_PID_CHANNEL_SUBBUF_SIZE
+
+/* DEFAULT_UST_PID_CHANNEL_SWITCH_TIMER */
+#undef CONFIG_DEFAULT_UST_PID_CHANNEL_SWITCH_TIMER
+
+/* DEFAULT_UST_UID_CHANNEL_BLOCKING_TIMEOUT */
+#undef CONFIG_DEFAULT_UST_UID_CHANNEL_BLOCKING_TIMEOUT
+
+/* DEFAULT_UST_UID_CHANNEL_LIVE_TIMER */
+#undef CONFIG_DEFAULT_UST_UID_CHANNEL_LIVE_TIMER
+
+/* DEFAULT_UST_UID_CHANNEL_MONITOR_TIMER */
+#undef CONFIG_DEFAULT_UST_UID_CHANNEL_MONITOR_TIMER
+
+/* DEFAULT_UST_UID_CHANNEL_READ_TIMER */
+#undef CONFIG_DEFAULT_UST_UID_CHANNEL_READ_TIMER
+
+/* DEFAULT_UST_UID_CHANNEL_SUBBUF_NUM */
+#undef CONFIG_DEFAULT_UST_UID_CHANNEL_SUBBUF_NUM
+
+/* DEFAULT_UST_UID_CHANNEL_SUBBUF_SIZE */
+#undef CONFIG_DEFAULT_UST_UID_CHANNEL_SUBBUF_SIZE
+
+/* DEFAULT_UST_UID_CHANNEL_SWITCH_TIMER */
+#undef CONFIG_DEFAULT_UST_UID_CHANNEL_SWITCH_TIMER
+
+/* DEFAULT_UST_UID_CHANNEL_WATCHDOG_TIMER */
+#undef CONFIG_DEFAULT_UST_UID_CHANNEL_WATCHDOG_TIMER
+
+/* LTTng system configuration directory. */
+#undef CONFIG_LTTNG_SYSTEM_CONFIGDIR
+
+/* LTTng system data directory. */
+#undef CONFIG_LTTNG_SYSTEM_DATADIR
+
+/* LTTng system runtime directory */
+#undef CONFIG_LTTNG_SYSTEM_RUNDIR
+
+/* Location of the sessiond executable. */
+#undef CONFIG_SESSIOND_BIN
+
+/* Define to 1 if you have the 'arc4random' function. */
+#undef HAVE_ARC4RANDOM
+
+/* Define to 1 if you have the <arpa/inet.h> header file. */
+#undef HAVE_ARPA_INET_H
+
+/* Define to 1 if you have the 'atexit' function. */
+#undef HAVE_ATEXIT
+
+/* Define to 1 if you have the 'bzero' function. */
+#undef HAVE_BZERO
+
+/* Define to 1 if you have the 'clock_gettime' function. */
+#undef HAVE_CLOCK_GETTIME
+
+/* define if the compiler supports basic C++11 syntax */
+#undef HAVE_CXX11
+
+/* This platform supports directory file descriptors. */
+#undef HAVE_DIRFD
+
+/* Define to 1 if you have the <dlfcn.h> header file. */
+#undef HAVE_DLFCN_H
+
+/* "Define to 1 if dlmopen is available." */
+#undef HAVE_DLMOPEN
+
+/* Define to 1 if you have the 'dup2' function. */
+#undef HAVE_DUP2
+
+/* Define to 1 if you have the <elf.h> header file. */
+#undef HAVE_ELF_H
+
+/* This platform supports epoll(7). */
+#undef HAVE_EPOLL
+
+/* Define to 1 if you have the 'epoll_create1' function. */
+#undef HAVE_EPOLL_CREATE1
+
+/* Define to 1 if you have the <fcntl.h> header file. */
+#undef HAVE_FCNTL_H
+
+/* Define to 1 if you have the 'fdatasync' function. */
+#undef HAVE_FDATASYNC
+
+/* Define to 1 if you have the 'flock' function. */
+#undef HAVE_FLOCK
+
+/* Define to 1 if you have the 'fls' function. */
+#undef HAVE_FLS
+
+/* Define to 1 if you have the 'ftruncate' function. */
+#undef HAVE_FTRUNCATE
+
+/* Define to 1 if you have the 'gethostname' function. */
+#undef HAVE_GETHOSTNAME
+
+/* Define to 1 if you have the <getopt.h> header file. */
+#undef HAVE_GETOPT_H
+
+/* Define to 1 if you have the 'getpagesize' function. */
+#undef HAVE_GETPAGESIZE
+
+/* Define to 1 if you have the 'getrandom' function. */
+#undef HAVE_GETRANDOM
+
+/* Define to 1 if you have the <grp.h> header file. */
+#undef HAVE_GRP_H
+
+/* Define to 1 if you have the <inttypes.h> header file. */
+#undef HAVE_INTTYPES_H
+
+/* Define if you have kmod support */
+#undef HAVE_KMOD
+
+/* Define if you have LTTng-UST control support */
+#undef HAVE_LIBLTTNG_UST_CTL
+
+/* Define to 1 if you have the 'rt' library (-lrt). */
+#undef HAVE_LIBRT
+
+/* Define to 1 if you have the <limits.h> header file. */
+#undef HAVE_LIMITS_H
+
+/* Define to 1 if you have the 'localtime_r' function. */
+#undef HAVE_LOCALTIME_R
+
+/* Define to 1 if you have the 'memchr' function. */
+#undef HAVE_MEMCHR
+
+/* Define to 1 if you have the 'memrchr' function. */
+#undef HAVE_MEMRCHR
+
+/* Define to 1 if you have the 'memset' function. */
+#undef HAVE_MEMSET
+
+/* Define to 1 if you have the <minix/config.h> header file. */
+#undef HAVE_MINIX_CONFIG_H
+
+/* Define to 1 if you have the 'mkdir' function. */
+#undef HAVE_MKDIR
+
+/* Define if you have LTTng-modules userspace callstack tracing support */
+#undef HAVE_MODULES_USERSPACE_CALLSTACK_CONTEXT
+
+/* Define to 1 if you have the 'munmap' function. */
+#undef HAVE_MUNMAP
+
+/* Define to 1 if you have the <netdb.h> header file. */
+#undef HAVE_NETDB_H
+
+/* Define to 1 if you have the <netinet/in.h> header file. */
+#undef HAVE_NETINET_IN_H
+
+/* Define to 1 if you have the <paths.h> header file. */
+#undef HAVE_PATHS_H
+
+/* Define to 1 if you have the <popt.h> header file. */
+#undef HAVE_POPT_H
+
+/* Define to 1 if you have the 'posix_fadvise' function. */
+#undef HAVE_POSIX_FADVISE
+
+/* Define if you have POSIX threads libraries and header files. */
+#undef HAVE_PTHREAD
+
+/* Have function pthread_getname_np(char*, size_t) */
+#undef HAVE_PTHREAD_GETNAME_NP_WITHOUT_TID
+
+/* Have function pthread_getname_np(pthread_t, char*, size_t) */
+#undef HAVE_PTHREAD_GETNAME_NP_WITH_TID
+
+/* Have function pthread_get_name_np(pthread_t, char*, size_t) */
+#undef HAVE_PTHREAD_GET_NAME_NP_WITH_TID
+
+/* Define to 1 if you have the <pthread.h> header file. */
+#undef HAVE_PTHREAD_H
+
+/* Have PTHREAD_PRIO_INHERIT. */
+#undef HAVE_PTHREAD_PRIO_INHERIT
+
+/* Have function pthread_setname_np(const char*) */
+#undef HAVE_PTHREAD_SETNAME_NP_WITHOUT_TID
+
+/* Have function pthread_setname_np(pthread_t, const char*) */
+#undef HAVE_PTHREAD_SETNAME_NP_WITH_TID
+
+/* Have function pthread_set_name_np(pthread_t, const char*) */
+#undef HAVE_PTHREAD_SET_NAME_NP_WITH_TID
+
+/* Define to 1 if you have the 'putenv' function. */
+#undef HAVE_PUTENV
+
+/* Define to 1 if you have the 'realpath' function. */
+#undef HAVE_REALPATH
+
+/* Define to 1 if you have the 'rmdir' function. */
+#undef HAVE_RMDIR
+
+/* Define to 1 if you have the 'sched_getcpu' function. */
+#undef HAVE_SCHED_GETCPU
+
+/* Define to 1 if you have the <signal.h> header file. */
+#undef HAVE_SIGNAL_H
+
+/* Define to 1 if you have the 'socket' function. */
+#undef HAVE_SOCKET
+
+/* Define to 1 if you have the <stddef.h> header file. */
+#undef HAVE_STDDEF_H
+
+/* Define to 1 if you have the <stdint.h> header file. */
+#undef HAVE_STDINT_H
+
+/* Define to 1 if you have the <stdio.h> header file. */
+#undef HAVE_STDIO_H
+
+/* Define to 1 if you have the <stdlib.h> header file. */
+#undef HAVE_STDLIB_H
+
+/* Define to 1 if you have the 'strchr' function. */
+#undef HAVE_STRCHR
+
+/* Define to 1 if you have the 'strcspn' function. */
+#undef HAVE_STRCSPN
+
+/* Define to 1 if you have the 'strdup' function. */
+#undef HAVE_STRDUP
+
+/* Define to 1 if you have the <strings.h> header file. */
+#undef HAVE_STRINGS_H
+
+/* Define to 1 if you have the <string.h> header file. */
+#undef HAVE_STRING_H
+
+/* Define to 1 if you have the 'strncasecmp' function. */
+#undef HAVE_STRNCASECMP
+
+/* Define to 1 if you have the 'strndup' function. */
+#undef HAVE_STRNDUP
+
+/* Define to 1 if you have the 'strnlen' function. */
+#undef HAVE_STRNLEN
+
+/* Define to 1 if you have the 'strpbrk' function. */
+#undef HAVE_STRPBRK
+
+/* Define to 1 if you have the 'strrchr' function. */
+#undef HAVE_STRRCHR
+
+/* Define to 1 if you have the 'strstr' function. */
+#undef HAVE_STRSTR
+
+/* Define to 1 if you have the 'strtol' function. */
+#undef HAVE_STRTOL
+
+/* Define to 1 if you have the 'strtoul' function. */
+#undef HAVE_STRTOUL
+
+/* Define to 1 if you have the 'strtoull' function. */
+#undef HAVE_STRTOULL
+
+/* Define to 1 if you have the 'sync_file_range' function. */
+#undef HAVE_SYNC_FILE_RANGE
+
+/* Define to 1 if you have the 'sysconf' function. */
+#undef HAVE_SYSCONF
+
+/* Define to 1 if you have the <sys/file.h> header file. */
+#undef HAVE_SYS_FILE_H
+
+/* Define to 1 if you have the <sys/ioctl.h> header file. */
+#undef HAVE_SYS_IOCTL_H
+
+/* Define to 1 if you have the <sys/ipc.h> header file. */
+#undef HAVE_SYS_IPC_H
+
+/* Define to 1 if you have the <sys/mount.h> header file. */
+#undef HAVE_SYS_MOUNT_H
+
+/* Define to 1 if you have the <sys/param.h> header file. */
+#undef HAVE_SYS_PARAM_H
+
+/* Define to 1 if you have the <sys/random.h> header file. */
+#undef HAVE_SYS_RANDOM_H
+
+/* Define to 1 if you have the <sys/shm.h> header file. */
+#undef HAVE_SYS_SHM_H
+
+/* Define to 1 if you have the <sys/socket.h> header file. */
+#undef HAVE_SYS_SOCKET_H
+
+/* Define to 1 if you have the <sys/stat.h> header file. */
+#undef HAVE_SYS_STAT_H
+
+/* Define to 1 if you have the <sys/syscall.h> header file. */
+#undef HAVE_SYS_SYSCALL_H
+
+/* Define to 1 if you have the <sys/time.h> header file. */
+#undef HAVE_SYS_TIME_H
+
+/* Define to 1 if you have the <sys/types.h> header file. */
+#undef HAVE_SYS_TYPES_H
+
+/* Define to 1 if you have the <sys/un.h> header file. */
+#undef HAVE_SYS_UN_H
+
+/* Define to 1 if you have the <unistd.h> header file. */
+#undef HAVE_UNISTD_H
+
+/* Define to 1 if you have the <wchar.h> header file. */
+#undef HAVE_WCHAR_H
+
+/* define if your compiler has __attribute__ */
+#undef HAVE___ATTRIBUTE__
+
+/* Embed --help messages. */
+#undef LTTNG_EMBED_HELP
+
+/* Has clock_gettime() support. */
+#undef LTTNG_HAVE_CLOCK_GETTIME
+
+/* Has fmemopen support. */
+#undef LTTNG_HAVE_FMEMOPEN
+
+/* Define to the sub-directory where libtool stores uninstalled libraries. */
+#undef LT_OBJDIR
+
+/* Path to man pages. */
+#undef MANPATH
+
+/* Name of package */
+#undef PACKAGE
+
+/* Define to the address where bug reports for this package should be sent. */
+#undef PACKAGE_BUGREPORT
+
+/* Define to the full name of this package. */
+#undef PACKAGE_NAME
+
+/* Define to the full name and version of this package. */
+#undef PACKAGE_STRING
+
+/* Define to the one symbol short name of this package. */
+#undef PACKAGE_TARNAME
+
+/* Define to the home page for this package. */
+#undef PACKAGE_URL
+
+/* Define to the version of this package. */
+#undef PACKAGE_VERSION
+
+/* Define to necessary symbol if this constant uses a non-standard name on
+   your system. */
+#undef PTHREAD_CREATE_JOINABLE
+
+/* Define to 1 if all of the C89 standard headers exist (not just the ones
+   required in a freestanding environment). This macro is provided for
+   backward compatibility; new code need not use it. */
+#undef STDC_HEADERS
+
+/* Enable extensions on AIX, Interix, z/OS.  */
+#ifndef _ALL_SOURCE
+# undef _ALL_SOURCE
+#endif
+/* Enable general extensions on macOS.  */
+#ifndef _DARWIN_C_SOURCE
+# undef _DARWIN_C_SOURCE
+#endif
+/* Enable general extensions on Solaris.  */
+#ifndef __EXTENSIONS__
+# undef __EXTENSIONS__
+#endif
+/* Enable GNU extensions on systems that have them.  */
+#ifndef _GNU_SOURCE
+# undef _GNU_SOURCE
+#endif
+/* Enable X/Open compliant socket functions that do not require linking
+   with -lxnet on HP-UX 11.11.  */
+#ifndef _HPUX_ALT_XOPEN_SOCKET_API
+# undef _HPUX_ALT_XOPEN_SOCKET_API
+#endif
+/* Identify the host operating system as Minix.
+   This macro does not affect the system headers' behavior.
+   A future release of Autoconf may stop defining this macro.  */
+#ifndef _MINIX
+# undef _MINIX
+#endif
+/* Enable general extensions on NetBSD.
+   Enable NetBSD compatibility extensions on Minix.  */
+#ifndef _NETBSD_SOURCE
+# undef _NETBSD_SOURCE
+#endif
+/* Enable OpenBSD compatibility extensions on NetBSD.
+   Oddly enough, this does nothing on OpenBSD.  */
+#ifndef _OPENBSD_SOURCE
+# undef _OPENBSD_SOURCE
+#endif
+/* Define to 1 if needed for POSIX-compatible behavior.  */
+#ifndef _POSIX_SOURCE
+# undef _POSIX_SOURCE
+#endif
+/* Define to 2 if needed for POSIX-compatible behavior.  */
+#ifndef _POSIX_1_SOURCE
+# undef _POSIX_1_SOURCE
+#endif
+/* Enable POSIX-compatible threading on Solaris.  */
+#ifndef _POSIX_PTHREAD_SEMANTICS
+# undef _POSIX_PTHREAD_SEMANTICS
+#endif
+/* Enable extensions specified by ISO/IEC TS 18661-5:2014.  */
+#ifndef __STDC_WANT_IEC_60559_ATTRIBS_EXT__
+# undef __STDC_WANT_IEC_60559_ATTRIBS_EXT__
+#endif
+/* Enable extensions specified by ISO/IEC TS 18661-1:2014.  */
+#ifndef __STDC_WANT_IEC_60559_BFP_EXT__
+# undef __STDC_WANT_IEC_60559_BFP_EXT__
+#endif
+/* Enable extensions specified by ISO/IEC TS 18661-2:2015.  */
+#ifndef __STDC_WANT_IEC_60559_DFP_EXT__
+# undef __STDC_WANT_IEC_60559_DFP_EXT__
+#endif
+/* Enable extensions specified by C23 Annex F.  */
+#ifndef __STDC_WANT_IEC_60559_EXT__
+# undef __STDC_WANT_IEC_60559_EXT__
+#endif
+/* Enable extensions specified by ISO/IEC TS 18661-4:2015.  */
+#ifndef __STDC_WANT_IEC_60559_FUNCS_EXT__
+# undef __STDC_WANT_IEC_60559_FUNCS_EXT__
+#endif
+/* Enable extensions specified by C23 Annex H and ISO/IEC TS 18661-3:2015.  */
+#ifndef __STDC_WANT_IEC_60559_TYPES_EXT__
+# undef __STDC_WANT_IEC_60559_TYPES_EXT__
+#endif
+/* Enable extensions specified by ISO/IEC TR 24731-2:2010.  */
+#ifndef __STDC_WANT_LIB_EXT2__
+# undef __STDC_WANT_LIB_EXT2__
+#endif
+/* Enable extensions specified by ISO/IEC 24747:2009.  */
+#ifndef __STDC_WANT_MATH_SPEC_FUNCS__
+# undef __STDC_WANT_MATH_SPEC_FUNCS__
+#endif
+/* Enable extensions on HP NonStop.  */
+#ifndef _TANDEM_SOURCE
+# undef _TANDEM_SOURCE
+#endif
+/* Enable X/Open extensions.  Define to 500 only if necessary
+   to make mbstate_t available.  */
+#ifndef _XOPEN_SOURCE
+# undef _XOPEN_SOURCE
+#endif
+
+
+/* Version number of package */
+#undef VERSION
+
+/* "" */
+#undef VERSION_DESCRIPTION
+
+/* LTTng-Tools major version number */
+#undef VERSION_MAJOR
+
+/* LTTng-Tools minor version number */
+#undef VERSION_MINOR
+
+/* "" */
+#undef VERSION_NAME
+
+/* LTTng-Tools patchlevel version number */
+#undef VERSION_PATCHLEVEL
+
+/* Define to 1 if 'lex' declares 'yytext' as a 'char *' by default, not a
+   'char[]'. */
+#undef YYTEXT_POINTER
+
+/* Number of bits in a file offset, on hosts where this is settable. */
+#undef _FILE_OFFSET_BITS
+
+/* Define to 1 on platforms where this makes off_t a 64-bit type. */
+#undef _LARGE_FILES
+
+/* Number of bits in time_t, on hosts where this is settable. */
+#undef _TIME_BITS
+
+/* Define for Solaris 2.5.1 so the uint32_t typedef from <sys/synch.h>,
+   <pthread.h>, or <semaphore.h> is not used. If the typedef were allowed, the
+   #define below would cause a syntax error. */
+#undef _UINT32_T
+
+/* Define for Solaris 2.5.1 so the uint64_t typedef from <sys/synch.h>,
+   <pthread.h>, or <semaphore.h> is not used. If the typedef were allowed, the
+   #define below would cause a syntax error. */
+#undef _UINT64_T
+
+/* Define for Solaris 2.5.1 so the uint8_t typedef from <sys/synch.h>,
+   <pthread.h>, or <semaphore.h> is not used. If the typedef were allowed, the
+   #define below would cause a syntax error. */
+#undef _UINT8_T
+
+/* Define to 1 on platforms where this makes time_t a 64-bit type. */
+#undef __MINGW_USE_VC2005_COMPAT
+
+/* Define as 'int' if <sys/types.h> doesn't define. */
+#undef gid_t
+
+/* Define to '__inline__' or '__inline' if that's what the C compiler
+   calls it, or to nothing if 'inline' is not supported under any name.  */
+#ifndef __cplusplus
+#undef inline
+#endif
+
+/* Define to the type of a signed integer type of width exactly 32 bits if
+   such a type exists and the standard includes do not define it. */
+#undef int32_t
+
+/* Define to the type of a signed integer type of width exactly 64 bits if
+   such a type exists and the standard includes do not define it. */
+#undef int64_t
+
+/* Define to 'int' if <sys/types.h> does not define. */
+#undef mode_t
+
+/* Define to 'long int' if <sys/types.h> does not define. */
+#undef off_t
+
+/* Define as a signed integer type capable of holding a process identifier. */
+#undef pid_t
+
+/* Define as 'unsigned int' if <stddef.h> doesn't define. */
+#undef size_t
+
+/* Define as 'int' if <sys/types.h> doesn't define. */
+#undef ssize_t
+
+/* Define as 'int' if <sys/types.h> doesn't define. */
+#undef uid_t
+
+/* Define to the type of an unsigned integer type of width exactly 16 bits if
+   such a type exists and the standard includes do not define it. */
+#undef uint16_t
+
+/* Define to the type of an unsigned integer type of width exactly 32 bits if
+   such a type exists and the standard includes do not define it. */
+#undef uint32_t
+
+/* Define to the type of an unsigned integer type of width exactly 64 bits if
+   such a type exists and the standard includes do not define it. */
+#undef uint64_t
+
+/* Define to the type of an unsigned integer type of width exactly 8 bits if
+   such a type exists and the standard includes do not define it. */
+#undef uint8_t

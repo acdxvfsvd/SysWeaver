@@ -1,0 +1,55 @@
+#!/bin/bash
+#
+# SPDX-FileCopyrightText: 2017 Jonathan Rajotte-Julien <jonathan.rajotte-julien@efficios.com>
+#
+# SPDX-License-Identifier: LGPL-2.1-only
+
+CURDIR=$(dirname "$0")/
+TESTDIR=$CURDIR/../../../
+
+TESTAPP_PATH="$TESTDIR/utils/testapp"
+TESTAPP_STATE_PATH=$(mktemp -u -t "tmp.test_notif_kernel_capture_application_state.XXXXXXXXXX")
+
+NUM_TESTS=104
+
+# shellcheck source=../../../utils/utils.sh
+source "$TESTDIR/utils/utils.sh"
+EVENT_GENERATOR_SCRIPT="${CURDIR}/util_event_generator.py"
+
+function test_basic_error_path
+{
+	READY_FILE="$(mktemp -u -t "generator_ready.XXXXXX")"
+	"${EVENT_GENERATOR_SCRIPT}" --ready-file "${READY_FILE}" --state-file "${TESTAPP_STATE_PATH}" --iterations 10 --run-once kernel_generate_filter_events &
+	APP_PID=$!
+	while [ ! -f "${READY_FILE}" ]; do
+		sleep 0.1
+	done
+	rm -f "${READY_FILE}"
+
+	"$CURDIR/notification" 7 LTTNG_DOMAIN_KERNEL $APP_PID \
+		"$TESTAPP_STATE_PATH"
+
+	kill -SIGUSR2 $APP_PID
+	wait $APP_PID 2> /dev/null
+}
+
+
+check_skip_kernel_test &&
+{
+	plan_skip_all "Skipping all tests."
+	exit 0
+}
+
+validate_lttng_modules_present
+tap_disable
+
+modprobe lttng-test
+
+start_lttng_sessiond_notap
+
+test_basic_error_path
+
+stop_lttng_sessiond_notap
+rmmod lttng-test
+
+rm -f "$TESTAPP_STATE_PATH"

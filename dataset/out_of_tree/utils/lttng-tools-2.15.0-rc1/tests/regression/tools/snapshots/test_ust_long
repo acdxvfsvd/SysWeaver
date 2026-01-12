@@ -1,0 +1,23 @@
+#!/bin/bash
+#
+# SPDX-FileCopyrightText: 2013 Julien Desfossez <jdesfossez@efficios.com>
+#
+# SPDX-License-Identifier: LGPL-2.1-only
+
+CURDIR=$(dirname $0)/
+NR_SNAPSHOT=1000
+TESTDIR=$CURDIR/../../..
+TEST_BIN="ust_test"
+
+source $TESTDIR/utils/utils.sh
+
+check_skip_long_regression_tests && {
+	plan_skip_all "Long regression tests disabled"
+	exit 0
+}
+
+if [ ! -x "$CURDIR/$TEST_BIN" ]; then
+	BAIL_OUT "No UST test found: $TEST_BIN"
+fi
+
+exec $CURDIR/$TEST_BIN $NR_SNAPSHOT

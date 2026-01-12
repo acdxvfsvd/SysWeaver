@@ -1,0 +1,7 @@
+project: drbd
+type: out_of_tree
+description: DRBD is a Linux kernel-based software solution that mirrors block devices (like hard drives or partitions) between servers over a network, effectively acting as a "Network RAID 1" to provide real-time high availability and data replication.
+kernel_path: /path/to/linux-6.8-copy/vmlinux
+bzImage_path: /path/to/linux-6.8-copy/arch/x86/boot/bzImage
+subsystem_path: /path/to/drbd
+util_path: /path/to/drbd-utils

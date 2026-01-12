@@ -1,0 +1,7 @@
+project: netatop
+type: out_of_tree
+description: NetAtop adds per-process network accounting hooks for the atop monitor via the accompanying netatopd userspace daemon.
+kernel_path: /path/to/linux-6.8/vmlinux
+bzImage_path: /path/to/linux-6.8/arch/x86/boot/bzImage
+subsystem_path: /path/to/netatop-3.1/module
+util_path: /path/to/netatop-3.1/daemon

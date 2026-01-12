@@ -1,0 +1,358 @@
+[
+  {
+    "arguments": [
+      "/usr/bin/cc",
+      "-c",
+      "-O",
+      "-Wall",
+      "-I/home/user/out_of_tree_modules/aufs-6.x/usr/include",
+      "-D_GNU_SOURCE",
+      "-I./libau",
+      "-DAUFHSM_CMD=\"/usr/bin/aufhsm\"",
+      "-DMOUNT_CMD=\"/bin/mount\"",
+      "-DUMOUNT_CMD=\"/bin/umount\"",
+      "-o",
+      "ver",
+      "ver.c"
+    ],
+    "directory": "/home/user/out_of_tree_modules/aufs-aufs-util",
+    "file": "/home/user/out_of_tree_modules/aufs-aufs-util/ver.c",
+    "output": "/home/user/out_of_tree_modules/aufs-aufs-util/ver"
+  },
+  {
+    "arguments": [
+      "/usr/bin/cc",
+      "-c",
+      "-O",
+      "-Wall",
+      "-I/home/user/out_of_tree_modules/aufs-6.x/usr/include",
+      "-D_GNU_SOURCE",
+      "-I./libau",
+      "-DAUFHSM_CMD=\"/usr/bin/aufhsm\"",
+      "-DMOUNT_CMD=\"/bin/mount\"",
+      "-DUMOUNT_CMD=\"/bin/umount\"",
+      "-o",
+      "c2tmac",
+      "c2tmac.c"
+    ],
+    "directory": "/home/user/out_of_tree_modules/aufs-aufs-util",
+    "file": "/home/user/out_of_tree_modules/aufs-aufs-util/c2tmac.c",
+    "output": "/home/user/out_of_tree_modules/aufs-aufs-util/c2tmac"
+  },
+  {
+    "arguments": [
+      "/usr/bin/cc",
+      "-O",
+      "-Wall",
+      "-I/home/user/out_of_tree_modules/aufs-6.x/usr/include",
+      "-D_GNU_SOURCE",
+      "-I./libau",
+      "-DAUFHSM_CMD=\"/usr/bin/aufhsm\"",
+      "-DMOUNT_CMD=\"/bin/mount\"",
+      "-DUMOUNT_CMD=\"/bin/umount\"",
+      "-c",
+      "-o",
+      "perror.o",
+      "perror.c"
+    ],
+    "directory": "/home/user/out_of_tree_modules/aufs-aufs-util",
+    "file": "/home/user/out_of_tree_modules/aufs-aufs-util/perror.c",
+    "output": "/home/user/out_of_tree_modules/aufs-aufs-util/perror.o"
+  },
+  {
+    "arguments": [
+      "/usr/bin/cc",
+      "-O",
+      "-Wall",
+      "-I/home/user/out_of_tree_modules/aufs-6.x/usr/include",
+      "-D_GNU_SOURCE",
+      "-I./libau",
+      "-DAUFHSM_CMD=\"/usr/bin/aufhsm\"",
+      "-DMOUNT_CMD=\"/bin/mount\"",
+      "-DUMOUNT_CMD=\"/bin/umount\"",
+      "-c",
+      "-o",
+      "proc_mnt.o",
+      "proc_mnt.c"
+    ],
+    "directory": "/home/user/out_of_tree_modules/aufs-aufs-util",
+    "file": "/home/user/out_of_tree_modules/aufs-aufs-util/proc_mnt.c",
+    "output": "/home/user/out_of_tree_modules/aufs-aufs-util/proc_mnt.o"
+  },
+  {
+    "arguments": [
+      "/usr/bin/cc",
+      "-O",
+      "-Wall",
+      "-I/home/user/out_of_tree_modules/aufs-6.x/usr/include",
+      "-D_GNU_SOURCE",
+      "-I./libau",
+      "-DAUFHSM_CMD=\"/usr/bin/aufhsm\"",
+      "-DMOUNT_CMD=\"/bin/mount\"",
+      "-DUMOUNT_CMD=\"/bin/umount\"",
+      "-c",
+      "-o",
+      "br.o",
+      "br.c"
+    ],
+    "directory": "/home/user/out_of_tree_modules/aufs-aufs-util",
+    "file": "/home/user/out_of_tree_modules/aufs-aufs-util/br.c",
+    "output": "/home/user/out_of_tree_modules/aufs-aufs-util/br.o"
+  },
+  {
+    "arguments": [
+      "/usr/bin/cc",
+      "-O",
+      "-Wall",
+      "-I/home/user/out_of_tree_modules/aufs-6.x/usr/include",
+      "-D_GNU_SOURCE",
+      "-I./libau",
+      "-DAUFHSM_CMD=\"/usr/bin/aufhsm\"",
+      "-DMOUNT_CMD=\"/bin/mount\"",
+      "-DUMOUNT_CMD=\"/bin/umount\"",
+      "-c",
+      "-o",
+      "plink.o",
+      "plink.c"
+    ],
+    "directory": "/home/user/out_of_tree_modules/aufs-aufs-util",
+    "file": "/home/user/out_of_tree_modules/aufs-aufs-util/plink.c",
+    "output": "/home/user/out_of_tree_modules/aufs-aufs-util/plink.o"
+  },
+  {
+    "arguments": [
+      "/usr/bin/cc",
+      "-O",
+      "-Wall",
+      "-I/home/user/out_of_tree_modules/aufs-6.x/usr/include",
+      "-D_GNU_SOURCE",
+      "-I./libau",
+      "-DAUFHSM_CMD=\"/usr/bin/aufhsm\"",
+      "-DMOUNT_CMD=\"/bin/mount\"",
+      "-DUMOUNT_CMD=\"/bin/umount\"",
+      "-c",
+      "-o",
+      "mtab.o",
+      "mtab.c"
+    ],
+    "directory": "/home/user/out_of_tree_modules/aufs-aufs-util",
+    "file": "/home/user/out_of_tree_modules/aufs-aufs-util/mtab.c",
+    "output": "/home/user/out_of_tree_modules/aufs-aufs-util/mtab.o"
+  },
+  {
+    "arguments": [
+      "/usr/bin/cc",
+      "-O",
+      "-Wall",
+      "-I/home/user/out_of_tree_modules/aufs-6.x/usr/include",
+      "-D_GNU_SOURCE",
+      "-I./libau",
+      "-DAUFHSM_CMD=\"/usr/bin/aufhsm\"",
+      "-DMOUNT_CMD=\"/bin/mount\"",
+      "-DUMOUNT_CMD=\"/bin/umount\"",
+      "-c",
+      "-o",
+      "auibusy.o",
+      "auibusy.c"
+    ],
+    "directory": "/home/user/out_of_tree_modules/aufs-aufs-util",
+    "file": "/home/user/out_of_tree_modules/aufs-aufs-util/auibusy.c",
+    "output": "/home/user/out_of_tree_modules/aufs-aufs-util/auibusy.o"
+  },
+  {
+    "arguments": [
+      "/usr/bin/cc",
+      "-O",
+      "-Wall",
+      "-I/home/user/out_of_tree_modules/aufs-6.x/usr/include",
+      "-D_GNU_SOURCE",
+      "-I./libau",
+      "-DAUFHSM_CMD=\"/usr/bin/aufhsm\"",
+      "-DMOUNT_CMD=\"/bin/mount\"",
+      "-DUMOUNT_CMD=\"/bin/umount\"",
+      "-c",
+      "-o",
+      "aumvdown.o",
+      "aumvdown.c"
+    ],
+    "directory": "/home/user/out_of_tree_modules/aufs-aufs-util",
+    "file": "/home/user/out_of_tree_modules/aufs-aufs-util/aumvdown.c",
+    "output": "/home/user/out_of_tree_modules/aufs-aufs-util/aumvdown.o"
+  },
+  {
+    "arguments": [
+      "/usr/bin/cc",
+      "-O",
+      "-Wall",
+      "-I/home/user/out_of_tree_modules/aufs-6.x/usr/include",
+      "-D_GNU_SOURCE",
+      "-I./libau",
+      "-DAUFHSM_CMD=\"/usr/bin/aufhsm\"",
+      "-DMOUNT_CMD=\"/bin/mount\"",
+      "-DUMOUNT_CMD=\"/bin/umount\"",
+      "-c",
+      "-o",
+      "auplink.o",
+      "auplink.c"
+    ],
+    "directory": "/home/user/out_of_tree_modules/aufs-aufs-util",
+    "file": "/home/user/out_of_tree_modules/aufs-aufs-util/auplink.c",
+    "output": "/home/user/out_of_tree_modules/aufs-aufs-util/auplink.o"
+  },
+  {
+    "arguments": [
+      "/usr/bin/cc",
+      "-O",
+      "-Wall",
+      "-I/home/user/out_of_tree_modules/aufs-6.x/usr/include",
+      "-D_GNU_SOURCE",
+      "-I./libau",
+      "-DAUFHSM_CMD=\"/usr/bin/aufhsm\"",
+      "-DMOUNT_CMD=\"/bin/mount\"",
+      "-DUMOUNT_CMD=\"/bin/umount\"",
+      "-c",
+      "-o",
+      "mount.aufs.o",
+      "mount.aufs.c"
+    ],
+    "directory": "/home/user/out_of_tree_modules/aufs-aufs-util",
+    "file": "/home/user/out_of_tree_modules/aufs-aufs-util/mount.aufs.c",
+    "output": "/home/user/out_of_tree_modules/aufs-aufs-util/mount.aufs.o"
+  },
+  {
+    "arguments": [
+      "/usr/bin/cc",
+      "-O",
+      "-Wall",
+      "-I/home/user/out_of_tree_modules/aufs-6.x/usr/include",
+      "-D_GNU_SOURCE",
+      "-I./libau",
+      "-DAUFHSM_CMD=\"/usr/bin/aufhsm\"",
+      "-DMOUNT_CMD=\"/bin/mount\"",
+      "-DUMOUNT_CMD=\"/bin/umount\"",
+      "-c",
+      "-o",
+      "umount.aufs.o",
+      "umount.aufs.c"
+    ],
+    "directory": "/home/user/out_of_tree_modules/aufs-aufs-util",
+    "file": "/home/user/out_of_tree_modules/aufs-aufs-util/umount.aufs.c",
+    "output": "/home/user/out_of_tree_modules/aufs-aufs-util/umount.aufs.o"
+  },
+  {
+    "arguments": [
+      "/usr/bin/cc",
+      "-c",
+      "-O",
+      "-Wall",
+      "-I/home/user/out_of_tree_modules/aufs-6.x/usr/include",
+      "-D_GNU_SOURCE",
+      "-I./libau",
+      "-DAUFHSM_CMD=\"/usr/bin/aufhsm\"",
+      "-DMOUNT_CMD=\"/bin/mount\"",
+      "-DUMOUNT_CMD=\"/bin/umount\"",
+      "-o",
+      "c2sh",
+      "c2sh.c"
+    ],
+    "directory": "/home/user/out_of_tree_modules/aufs-aufs-util",
+    "file": "/home/user/out_of_tree_modules/aufs-aufs-util/c2sh.c",
+    "output": "/home/user/out_of_tree_modules/aufs-aufs-util/c2sh"
+  },
+  {
+    "arguments": [
+      "/usr/bin/cc",
+      "-O",
+      "-Wall",
+      "-fPIC",
+      "-I/home/user/out_of_tree_modules/aufs-6.x/usr/include",
+      "-D_GNU_SOURCE",
+      "-I./libau",
+      "-DAUFHSM_CMD=/usr/bin/aufhsm",
+      "-DMOUNT_CMD=/bin/mount",
+      "-DUMOUNT_CMD=/bin/umount",
+      "-DNDEBUG",
+      "-D_REENTRANT",
+      "-I.",
+      "-c",
+      "-o",
+      "libau.o",
+      "libau.c"
+    ],
+    "directory": "/home/user/out_of_tree_modules/aufs-aufs-util/libau",
+    "file": "/home/user/out_of_tree_modules/aufs-aufs-util/libau/libau.c",
+    "output": "/home/user/out_of_tree_modules/aufs-aufs-util/libau/libau.o"
+  },
+  {
+    "arguments": [
+      "/usr/bin/cc",
+      "-O",
+      "-Wall",
+      "-fPIC",
+      "-I/home/user/out_of_tree_modules/aufs-6.x/usr/include",
+      "-D_GNU_SOURCE",
+      "-I./libau",
+      "-DAUFHSM_CMD=/usr/bin/aufhsm",
+      "-DMOUNT_CMD=/bin/mount",
+      "-DUMOUNT_CMD=/bin/umount",
+      "-DNDEBUG",
+      "-D_REENTRANT",
+      "-I.",
+      "-c",
+      "-o",
+      "rdu_lib.o",
+      "rdu_lib.c"
+    ],
+    "directory": "/home/user/out_of_tree_modules/aufs-aufs-util/libau",
+    "file": "/home/user/out_of_tree_modules/aufs-aufs-util/libau/rdu_lib.c",
+    "output": "/home/user/out_of_tree_modules/aufs-aufs-util/libau/rdu_lib.o"
+  },
+  {
+    "arguments": [
+      "/usr/bin/cc",
+      "-O",
+      "-Wall",
+      "-fPIC",
+      "-I/home/user/out_of_tree_modules/aufs-6.x/usr/include",
+      "-D_GNU_SOURCE",
+      "-I./libau",
+      "-DAUFHSM_CMD=/usr/bin/aufhsm",
+      "-DMOUNT_CMD=/bin/mount",
+      "-DUMOUNT_CMD=/bin/umount",
+      "-DNDEBUG",
+      "-D_REENTRANT",
+      "-I.",
+      "-c",
+      "-o",
+      "rdu.o",
+      "rdu.c"
+    ],
+    "directory": "/home/user/out_of_tree_modules/aufs-aufs-util/libau",
+    "file": "/home/user/out_of_tree_modules/aufs-aufs-util/libau/rdu.c",
+    "output": "/home/user/out_of_tree_modules/aufs-aufs-util/libau/rdu.o"
+  },
+  {
+    "arguments": [
+      "/usr/bin/cc",
+      "-O",
+      "-Wall",
+      "-fPIC",
+      "-I/home/user/out_of_tree_modules/aufs-6.x/usr/include",
+      "-D_GNU_SOURCE",
+      "-I./libau",
+      "-DAUFHSM_CMD=/usr/bin/aufhsm",
+      "-DMOUNT_CMD=/bin/mount",
+      "-DUMOUNT_CMD=/bin/umount",
+      "-DNDEBUG",
+      "-D_REENTRANT",
+      "-I.",
+      "-c",
+      "-o",
+      "pathconf.o",
+      "pathconf.c"
+    ],
+    "directory": "/home/user/out_of_tree_modules/aufs-aufs-util/libau",
+    "file": "/home/user/out_of_tree_modules/aufs-aufs-util/libau/pathconf.c",
+    "output": "/home/user/out_of_tree_modules/aufs-aufs-util/libau/pathconf.o"
+  }
+]

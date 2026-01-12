@@ -1,0 +1,8 @@
+project: udmabuf
+type: in_tree
+description: aufs is a kernel module that provides a filesystem that allows you to mount multiple filesystems on top of each other.
+kernel_path: /path/to/linux-6.8/vmlinux
+bzImage_path: /path/to/linux-6.8/arch/x86/boot/bzImage
+subsystem_path: /path/to/linux-6.8/drivers/dma-buf/
+util_path: /path/to/kernel_utils/udmabuf_examples
+additional_constraint: "please focus on the device node of /dev/udmabuf, and exclude other devices"

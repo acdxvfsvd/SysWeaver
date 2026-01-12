@@ -1,0 +1,7 @@
+project: gtp5g
+type: out_of_tree
+description: gtp5g is a customized Linux kernel module that implements 5G-specific GTP-U tunneling and PDU Session Container headers to serve as the high-performance data plane for open-source 5G User Plane Functions (UPF).
+kernel_path: /path/to/linux-6.8-copy/vmlinux
+bzImage_path: /path/to/linux-6.8-copy/arch/x86/boot/bzImage
+subsystem_path: /path/to/gtp5g
+util_path: /path/to/go-gtp5gnl

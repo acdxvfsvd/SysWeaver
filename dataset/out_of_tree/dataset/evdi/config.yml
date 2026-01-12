@@ -1,0 +1,7 @@
+project: evdi
+type: out_of_tree
+description: EVDI (Extensible Virtual Display Interface) provides a virtual display driver used by DisplayLink and similar USB graphics stacks to create and manage additional monitors.
+kernel_path: /path/to/linux-6.8/vmlinux
+bzImage_path: /path/to/linux-6.8/arch/x86/boot/bzImage
+subsystem_path: /path/to/evdi/module
+util_path: /path/to/evdi/library

@@ -1,0 +1,128 @@
+[
+  {
+    "directory": "/data/user/kernel_utils/ksmbd-tools/builddir",
+    "command": "cc -Iaddshare/libaddshare.a.p -Iaddshare -I../addshare -I. -I.. -I../include -I/usr/include/glib-2.0 -I/usr/lib/x86_64-linux-gnu/glib-2.0/include -I/data/user/kernels/linux-6.8-copy/usr/include -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=gnu99 -O0 -g -DHAVE_CONFIG_H -fPIC '-DSYSCONFDIR=\"/usr/local/etc\"' '-DRUNSTATEDIR=\"/var/local/run\"' -MD -MQ addshare/libaddshare.a.p/share_admin.c.o -MF addshare/libaddshare.a.p/share_admin.c.o.d -o addshare/libaddshare.a.p/share_admin.c.o -c ../addshare/share_admin.c",
+    "file": "../addshare/share_admin.c",
+    "output": "addshare/libaddshare.a.p/share_admin.c.o"
+  },
+  {
+    "directory": "/data/user/kernel_utils/ksmbd-tools/builddir",
+    "command": "cc -Iaddshare/libaddshare.a.p -Iaddshare -I../addshare -I. -I.. -I../include -I/usr/include/glib-2.0 -I/usr/lib/x86_64-linux-gnu/glib-2.0/include -I/data/user/kernels/linux-6.8-copy/usr/include -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=gnu99 -O0 -g -DHAVE_CONFIG_H -fPIC '-DSYSCONFDIR=\"/usr/local/etc\"' '-DRUNSTATEDIR=\"/var/local/run\"' -MD -MQ addshare/libaddshare.a.p/addshare.c.o -MF addshare/libaddshare.a.p/addshare.c.o.d -o addshare/libaddshare.a.p/addshare.c.o -c ../addshare/addshare.c",
+    "file": "../addshare/addshare.c",
+    "output": "addshare/libaddshare.a.p/addshare.c.o"
+  },
+  {
+    "directory": "/data/user/kernel_utils/ksmbd-tools/builddir",
+    "command": "cc -Iadduser/libadduser.a.p -Iadduser -I../adduser -I. -I.. -I../include -I/usr/include/glib-2.0 -I/usr/lib/x86_64-linux-gnu/glib-2.0/include -I/data/user/kernels/linux-6.8-copy/usr/include -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=gnu99 -O0 -g -DHAVE_CONFIG_H -fPIC '-DSYSCONFDIR=\"/usr/local/etc\"' '-DRUNSTATEDIR=\"/var/local/run\"' -MD -MQ adduser/libadduser.a.p/md4_hash.c.o -MF adduser/libadduser.a.p/md4_hash.c.o.d -o adduser/libadduser.a.p/md4_hash.c.o -c ../adduser/md4_hash.c",
+    "file": "../adduser/md4_hash.c",
+    "output": "adduser/libadduser.a.p/md4_hash.c.o"
+  },
+  {
+    "directory": "/data/user/kernel_utils/ksmbd-tools/builddir",
+    "command": "cc -Iadduser/libadduser.a.p -Iadduser -I../adduser -I. -I.. -I../include -I/usr/include/glib-2.0 -I/usr/lib/x86_64-linux-gnu/glib-2.0/include -I/data/user/kernels/linux-6.8-copy/usr/include -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=gnu99 -O0 -g -DHAVE_CONFIG_H -fPIC '-DSYSCONFDIR=\"/usr/local/etc\"' '-DRUNSTATEDIR=\"/var/local/run\"' -MD -MQ adduser/libadduser.a.p/user_admin.c.o -MF adduser/libadduser.a.p/user_admin.c.o.d -o adduser/libadduser.a.p/user_admin.c.o -c ../adduser/user_admin.c",
+    "file": "../adduser/user_admin.c",
+    "output": "adduser/libadduser.a.p/user_admin.c.o"
+  },
+  {
+    "directory": "/data/user/kernel_utils/ksmbd-tools/builddir",
+    "command": "cc -Iadduser/libadduser.a.p -Iadduser -I../adduser -I. -I.. -I../include -I/usr/include/glib-2.0 -I/usr/lib/x86_64-linux-gnu/glib-2.0/include -I/data/user/kernels/linux-6.8-copy/usr/include -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=gnu99 -O0 -g -DHAVE_CONFIG_H -fPIC '-DSYSCONFDIR=\"/usr/local/etc\"' '-DRUNSTATEDIR=\"/var/local/run\"' -MD -MQ adduser/libadduser.a.p/adduser.c.o -MF adduser/libadduser.a.p/adduser.c.o.d -o adduser/libadduser.a.p/adduser.c.o -c ../adduser/adduser.c",
+    "file": "../adduser/adduser.c",
+    "output": "adduser/libadduser.a.p/adduser.c.o"
+  },
+  {
+    "directory": "/data/user/kernel_utils/ksmbd-tools/builddir",
+    "command": "cc -Icontrol/libcontrol.a.p -Icontrol -I../control -I. -I.. -I../include -I/usr/include/glib-2.0 -I/usr/lib/x86_64-linux-gnu/glib-2.0/include -I/data/user/kernels/linux-6.8-copy/usr/include -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=gnu99 -O0 -g -DHAVE_CONFIG_H -fPIC '-DSYSCONFDIR=\"/usr/local/etc\"' '-DRUNSTATEDIR=\"/var/local/run\"' -MD -MQ control/libcontrol.a.p/control.c.o -MF control/libcontrol.a.p/control.c.o.d -o control/libcontrol.a.p/control.c.o -c ../control/control.c",
+    "file": "../control/control.c",
+    "output": "control/libcontrol.a.p/control.c.o"
+  },
+  {
+    "directory": "/data/user/kernel_utils/ksmbd-tools/builddir",
+    "command": "cc -Imountd/libmountd.a.p -Imountd -I../mountd -I. -I.. -I../include -I/usr/include/glib-2.0 -I/usr/lib/x86_64-linux-gnu/glib-2.0/include -I/usr/include/libnl3 -I/data/user/kernels/linux-6.8-copy/usr/include -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=gnu99 -O0 -g -DHAVE_CONFIG_H -fPIC '-DSYSCONFDIR=\"/usr/local/etc\"' '-DRUNSTATEDIR=\"/var/local/run\"' -MD -MQ mountd/libmountd.a.p/worker.c.o -MF mountd/libmountd.a.p/worker.c.o.d -o mountd/libmountd.a.p/worker.c.o -c ../mountd/worker.c",
+    "file": "../mountd/worker.c",
+    "output": "mountd/libmountd.a.p/worker.c.o"
+  },
+  {
+    "directory": "/data/user/kernel_utils/ksmbd-tools/builddir",
+    "command": "cc -Imountd/libmountd.a.p -Imountd -I../mountd -I. -I.. -I../include -I/usr/include/glib-2.0 -I/usr/lib/x86_64-linux-gnu/glib-2.0/include -I/usr/include/libnl3 -I/data/user/kernels/linux-6.8-copy/usr/include -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=gnu99 -O0 -g -DHAVE_CONFIG_H -fPIC '-DSYSCONFDIR=\"/usr/local/etc\"' '-DRUNSTATEDIR=\"/var/local/run\"' -MD -MQ mountd/libmountd.a.p/ipc.c.o -MF mountd/libmountd.a.p/ipc.c.o.d -o mountd/libmountd.a.p/ipc.c.o -c ../mountd/ipc.c",
+    "file": "../mountd/ipc.c",
+    "output": "mountd/libmountd.a.p/ipc.c.o"
+  },
+  {
+    "directory": "/data/user/kernel_utils/ksmbd-tools/builddir",
+    "command": "cc -Imountd/libmountd.a.p -Imountd -I../mountd -I. -I.. -I../include -I/usr/include/glib-2.0 -I/usr/lib/x86_64-linux-gnu/glib-2.0/include -I/usr/include/libnl3 -I/data/user/kernels/linux-6.8-copy/usr/include -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=gnu99 -O0 -g -DHAVE_CONFIG_H -fPIC '-DSYSCONFDIR=\"/usr/local/etc\"' '-DRUNSTATEDIR=\"/var/local/run\"' -MD -MQ mountd/libmountd.a.p/rpc.c.o -MF mountd/libmountd.a.p/rpc.c.o.d -o mountd/libmountd.a.p/rpc.c.o -c ../mountd/rpc.c",
+    "file": "../mountd/rpc.c",
+    "output": "mountd/libmountd.a.p/rpc.c.o"
+  },
+  {
+    "directory": "/data/user/kernel_utils/ksmbd-tools/builddir",
+    "command": "cc -Imountd/libmountd.a.p -Imountd -I../mountd -I. -I.. -I../include -I/usr/include/glib-2.0 -I/usr/lib/x86_64-linux-gnu/glib-2.0/include -I/usr/include/libnl3 -I/data/user/kernels/linux-6.8-copy/usr/include -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=gnu99 -O0 -g -DHAVE_CONFIG_H -fPIC '-DSYSCONFDIR=\"/usr/local/etc\"' '-DRUNSTATEDIR=\"/var/local/run\"' -MD -MQ mountd/libmountd.a.p/rpc_srvsvc.c.o -MF mountd/libmountd.a.p/rpc_srvsvc.c.o.d -o mountd/libmountd.a.p/rpc_srvsvc.c.o -c ../mountd/rpc_srvsvc.c",
+    "file": "../mountd/rpc_srvsvc.c",
+    "output": "mountd/libmountd.a.p/rpc_srvsvc.c.o"
+  },
+  {
+    "directory": "/data/user/kernel_utils/ksmbd-tools/builddir",
+    "command": "cc -Imountd/libmountd.a.p -Imountd -I../mountd -I. -I.. -I../include -I/usr/include/glib-2.0 -I/usr/lib/x86_64-linux-gnu/glib-2.0/include -I/usr/include/libnl3 -I/data/user/kernels/linux-6.8-copy/usr/include -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=gnu99 -O0 -g -DHAVE_CONFIG_H -fPIC '-DSYSCONFDIR=\"/usr/local/etc\"' '-DRUNSTATEDIR=\"/var/local/run\"' -MD -MQ mountd/libmountd.a.p/rpc_wkssvc.c.o -MF mountd/libmountd.a.p/rpc_wkssvc.c.o.d -o mountd/libmountd.a.p/rpc_wkssvc.c.o -c ../mountd/rpc_wkssvc.c",
+    "file": "../mountd/rpc_wkssvc.c",
+    "output": "mountd/libmountd.a.p/rpc_wkssvc.c.o"
+  },
+  {
+    "directory": "/data/user/kernel_utils/ksmbd-tools/builddir",
+    "command": "cc -Imountd/libmountd.a.p -Imountd -I../mountd -I. -I.. -I../include -I/usr/include/glib-2.0 -I/usr/lib/x86_64-linux-gnu/glib-2.0/include -I/usr/include/libnl3 -I/data/user/kernels/linux-6.8-copy/usr/include -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=gnu99 -O0 -g -DHAVE_CONFIG_H -fPIC '-DSYSCONFDIR=\"/usr/local/etc\"' '-DRUNSTATEDIR=\"/var/local/run\"' -MD -MQ mountd/libmountd.a.p/mountd.c.o -MF mountd/libmountd.a.p/mountd.c.o.d -o mountd/libmountd.a.p/mountd.c.o -c ../mountd/mountd.c",
+    "file": "../mountd/mountd.c",
+    "output": "mountd/libmountd.a.p/mountd.c.o"
+  },
+  {
+    "directory": "/data/user/kernel_utils/ksmbd-tools/builddir",
+    "command": "cc -Imountd/libmountd.a.p -Imountd -I../mountd -I. -I.. -I../include -I/usr/include/glib-2.0 -I/usr/lib/x86_64-linux-gnu/glib-2.0/include -I/usr/include/libnl3 -I/data/user/kernels/linux-6.8-copy/usr/include -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=gnu99 -O0 -g -DHAVE_CONFIG_H -fPIC '-DSYSCONFDIR=\"/usr/local/etc\"' '-DRUNSTATEDIR=\"/var/local/run\"' -MD -MQ mountd/libmountd.a.p/smbacl.c.o -MF mountd/libmountd.a.p/smbacl.c.o.d -o mountd/libmountd.a.p/smbacl.c.o -c ../mountd/smbacl.c",
+    "file": "../mountd/smbacl.c",
+    "output": "mountd/libmountd.a.p/smbacl.c.o"
+  },
+  {
+    "directory": "/data/user/kernel_utils/ksmbd-tools/builddir",
+    "command": "cc -Imountd/libmountd.a.p -Imountd -I../mountd -I. -I.. -I../include -I/usr/include/glib-2.0 -I/usr/lib/x86_64-linux-gnu/glib-2.0/include -I/usr/include/libnl3 -I/data/user/kernels/linux-6.8-copy/usr/include -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=gnu99 -O0 -g -DHAVE_CONFIG_H -fPIC '-DSYSCONFDIR=\"/usr/local/etc\"' '-DRUNSTATEDIR=\"/var/local/run\"' -MD -MQ mountd/libmountd.a.p/rpc_samr.c.o -MF mountd/libmountd.a.p/rpc_samr.c.o.d -o mountd/libmountd.a.p/rpc_samr.c.o -c ../mountd/rpc_samr.c",
+    "file": "../mountd/rpc_samr.c",
+    "output": "mountd/libmountd.a.p/rpc_samr.c.o"
+  },
+  {
+    "directory": "/data/user/kernel_utils/ksmbd-tools/builddir",
+    "command": "cc -Imountd/libmountd.a.p -Imountd -I../mountd -I. -I.. -I../include -I/usr/include/glib-2.0 -I/usr/lib/x86_64-linux-gnu/glib-2.0/include -I/usr/include/libnl3 -I/data/user/kernels/linux-6.8-copy/usr/include -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=gnu99 -O0 -g -DHAVE_CONFIG_H -fPIC '-DSYSCONFDIR=\"/usr/local/etc\"' '-DRUNSTATEDIR=\"/var/local/run\"' -MD -MQ mountd/libmountd.a.p/rpc_lsarpc.c.o -MF mountd/libmountd.a.p/rpc_lsarpc.c.o.d -o mountd/libmountd.a.p/rpc_lsarpc.c.o -c ../mountd/rpc_lsarpc.c",
+    "file": "../mountd/rpc_lsarpc.c",
+    "output": "mountd/libmountd.a.p/rpc_lsarpc.c.o"
+  },
+  {
+    "directory": "/data/user/kernel_utils/ksmbd-tools/builddir",
+    "command": "cc -Itools/ksmbd.tools.p -Itools -I../tools -I. -I.. -I../include -I/usr/include/glib-2.0 -I/usr/lib/x86_64-linux-gnu/glib-2.0/include -I/data/user/kernels/linux-6.8-copy/usr/include -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=gnu99 -O0 -g -DHAVE_CONFIG_H '-DSYSCONFDIR=\"/usr/local/etc\"' '-DRUNSTATEDIR=\"/var/local/run\"' -MD -MQ tools/ksmbd.tools.p/management_tree_conn.c.o -MF tools/ksmbd.tools.p/management_tree_conn.c.o.d -o tools/ksmbd.tools.p/management_tree_conn.c.o -c ../tools/management/tree_conn.c",
+    "file": "../tools/management/tree_conn.c",
+    "output": "tools/ksmbd.tools.p/management_tree_conn.c.o"
+  },
+  {
+    "directory": "/data/user/kernel_utils/ksmbd-tools/builddir",
+    "command": "cc -Itools/ksmbd.tools.p -Itools -I../tools -I. -I.. -I../include -I/usr/include/glib-2.0 -I/usr/lib/x86_64-linux-gnu/glib-2.0/include -I/data/user/kernels/linux-6.8-copy/usr/include -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=gnu99 -O0 -g -DHAVE_CONFIG_H '-DSYSCONFDIR=\"/usr/local/etc\"' '-DRUNSTATEDIR=\"/var/local/run\"' -MD -MQ tools/ksmbd.tools.p/management_user.c.o -MF tools/ksmbd.tools.p/management_user.c.o.d -o tools/ksmbd.tools.p/management_user.c.o -c ../tools/management/user.c",
+    "file": "../tools/management/user.c",
+    "output": "tools/ksmbd.tools.p/management_user.c.o"
+  },
+  {
+    "directory": "/data/user/kernel_utils/ksmbd-tools/builddir",
+    "command": "cc -Itools/ksmbd.tools.p -Itools -I../tools -I. -I.. -I../include -I/usr/include/glib-2.0 -I/usr/lib/x86_64-linux-gnu/glib-2.0/include -I/data/user/kernels/linux-6.8-copy/usr/include -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=gnu99 -O0 -g -DHAVE_CONFIG_H '-DSYSCONFDIR=\"/usr/local/etc\"' '-DRUNSTATEDIR=\"/var/local/run\"' -MD -MQ tools/ksmbd.tools.p/management_share.c.o -MF tools/ksmbd.tools.p/management_share.c.o.d -o tools/ksmbd.tools.p/management_share.c.o -c ../tools/management/share.c",
+    "file": "../tools/management/share.c",
+    "output": "tools/ksmbd.tools.p/management_share.c.o"
+  },
+  {
+    "directory": "/data/user/kernel_utils/ksmbd-tools/builddir",
+    "command": "cc -Itools/ksmbd.tools.p -Itools -I../tools -I. -I.. -I../include -I/usr/include/glib-2.0 -I/usr/lib/x86_64-linux-gnu/glib-2.0/include -I/data/user/kernels/linux-6.8-copy/usr/include -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=gnu99 -O0 -g -DHAVE_CONFIG_H '-DSYSCONFDIR=\"/usr/local/etc\"' '-DRUNSTATEDIR=\"/var/local/run\"' -MD -MQ tools/ksmbd.tools.p/management_session.c.o -MF tools/ksmbd.tools.p/management_session.c.o.d -o tools/ksmbd.tools.p/management_session.c.o -c ../tools/management/session.c",
+    "file": "../tools/management/session.c",
+    "output": "tools/ksmbd.tools.p/management_session.c.o"
+  },
+  {
+    "directory": "/data/user/kernel_utils/ksmbd-tools/builddir",
+    "command": "cc -Itools/ksmbd.tools.p -Itools -I../tools -I. -I.. -I../include -I/usr/include/glib-2.0 -I/usr/lib/x86_64-linux-gnu/glib-2.0/include -I/data/user/kernels/linux-6.8-copy/usr/include -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=gnu99 -O0 -g -DHAVE_CONFIG_H '-DSYSCONFDIR=\"/usr/local/etc\"' '-DRUNSTATEDIR=\"/var/local/run\"' -MD -MQ tools/ksmbd.tools.p/config_parser.c.o -MF tools/ksmbd.tools.p/config_parser.c.o.d -o tools/ksmbd.tools.p/config_parser.c.o -c ../tools/config_parser.c",
+    "file": "../tools/config_parser.c",
+    "output": "tools/ksmbd.tools.p/config_parser.c.o"
+  },
+  {
+    "directory": "/data/user/kernel_utils/ksmbd-tools/builddir",
+    "command": "cc -Itools/ksmbd.tools.p -Itools -I../tools -I. -I.. -I../include -I/usr/include/glib-2.0 -I/usr/lib/x86_64-linux-gnu/glib-2.0/include -I/data/user/kernels/linux-6.8-copy/usr/include -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=gnu99 -O0 -g -DHAVE_CONFIG_H '-DSYSCONFDIR=\"/usr/local/etc\"' '-DRUNSTATEDIR=\"/var/local/run\"' -MD -MQ tools/ksmbd.tools.p/tools.c.o -MF tools/ksmbd.tools.p/tools.c.o.d -o tools/ksmbd.tools.p/tools.c.o -c ../tools/tools.c",
+    "file": "../tools/tools.c",
+    "output": "tools/ksmbd.tools.p/tools.c.o"
+  }
+]

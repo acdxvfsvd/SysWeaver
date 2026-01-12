@@ -1,0 +1,16 @@
+$ out=$(cat show-resource.msgs | drbdsetup_instrumented show --json) ; echo $? ; echo "$out" ; echo "$out" | jq > /dev/null
+0
+[
+    {
+        "resource": "some-resource",
+        "options": {
+            "auto-promote": true,
+            "on-no-quorum": "suspend-io"
+        },
+        "_this_host": {
+            "node-id": 4,
+            "volumes": [
+            ]
+        }
+    }
+]

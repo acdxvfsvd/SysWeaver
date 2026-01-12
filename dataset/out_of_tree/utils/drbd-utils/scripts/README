@@ -1,0 +1,10 @@
+drbd
+	drbd sys-v type init script
+drbdadm.bash_completion
+	bash completion for the drbdadm command
+outdate-peer.sh
+	example implementation of the fence-peer mechanism using ssh
+drbd.conf
+	commented example configuration
+VCS/*
+	Veritas Cluster Server integration scripts

@@ -1,0 +1,3 @@
+$ cat events2-destroy-before-exists.msgs | drbdsetup_instrumented events2; echo $?
+exists -
+0

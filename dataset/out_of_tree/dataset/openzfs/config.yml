@@ -1,0 +1,7 @@
+project: openzfs
+type: out_of_tree
+description: OpenZFS provides the ZFS filesystem and volume manager with pooled storage, snapshots, and rich ioctl-driven tooling via zpool/zfs.
+kernel_path: /path/to/linux-6.8-kprobe-nodbg/vmlinux
+bzImage_path: /path/to/linux-6.8-kprobe-nodbg/arch/x86/boot/bzImage
+subsystem_path: /path/to/openzfs-2.4.0
+util_path: /path/to/openzfs-2.4.0/cmd

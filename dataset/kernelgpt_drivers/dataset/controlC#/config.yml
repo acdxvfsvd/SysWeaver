@@ -1,0 +1,8 @@
+project: controlC#
+type: in_tree
+description: aufs is a kernel module that provides a filesystem that allows you to mount multiple filesystems on top of each other.
+kernel_path: /path/to/linux-6.8/vmlinux
+bzImage_path: /path/to/linux-6.8/arch/x86/boot/bzImage
+subsystem_path: /path/to/linux-6.8/sound/core
+util_path: /path/to/kernel_utils/alsa-utils/alsa-utils-1.2.11
+additional_constraint: "please focus on the device node controlC#, in which # is a number, and exclude other devices"

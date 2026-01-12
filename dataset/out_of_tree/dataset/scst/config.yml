@@ -1,0 +1,7 @@
+project: scst
+type: out_of_tree
+description: SCST is a Linux kernel subsystem that turns your machine into a high-performance storage server (SAN) by enabling it to export local storage devices to remote clients over networks like iSCSI or Fibre Channel..
+kernel_path: /path/to/linux-6.8/vmlinux
+bzImage_path: /path/to/linux-6.8/arch/x86/boot/bzImage
+subsystem_path: /path/to/scst
+util_path: /path/to/scst

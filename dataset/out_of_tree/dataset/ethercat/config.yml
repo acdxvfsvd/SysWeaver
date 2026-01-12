@@ -1,0 +1,7 @@
+project: ethercat
+type: out_of_tree
+description: The IgH EtherCAT Master is a Linux kernel subsystem that turns a standard computer into a real-time industrial fieldbus master, enabling it to control distributed automation devices (like servos and I/O modules) using standard Ethernet hardware.
+kernel_path: /path/to/linux-6.8-copy/vmlinux
+bzImage_path: /path/to/linux-6.8-copy/arch/x86/boot/bzImage
+subsystem_path: /path/to/ethercat
+util_path: /path/to/ethercat/tool

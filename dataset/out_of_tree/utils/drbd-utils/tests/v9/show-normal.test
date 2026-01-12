@@ -1,0 +1,48 @@
+$ out=$(cat show-normal.msgs | drbdsetup_instrumented show --json) ; echo $? ; echo "$out" ; echo "$out" | jq > /dev/null
+0
+[
+    {
+        "resource": "some-resource",
+        "options": {
+            "auto-promote": true,
+            "on-no-quorum": "suspend-io"
+        },
+        "_this_host": {
+            "node-id": 4,
+            "volumes": [
+                {
+                    "volume_nr": 0,
+                    "device_minor": 1000,
+                    "backing-disk": "/dev/sda",
+                    "meta-disk": "internal",
+                    "disk": {
+                        "al-extents": "1237",
+                        "read-balancing": "prefer-local",
+                        "max-bio-size": "1048576"
+                    }
+                }
+            ]
+        },
+        "connections": [
+            {
+                "paths": [
+                ],
+                "_cstate": "Connected",
+                "net": {
+                    "ping-int": "10",
+                    "allow-two-primaries": false
+                },
+                "volumes": [
+                    {
+                        "volume_nr": 0,
+                        "disk": {
+                            "c-max-rate": "102400k",
+                            "c-min-rate": "250k"
+                        }
+                    }
+                ],
+                "_peer_node_id": 1
+            }
+        ]
+    }
+]

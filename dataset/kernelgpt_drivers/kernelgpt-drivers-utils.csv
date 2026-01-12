@@ -1,0 +1,30 @@
+Subsystem,Util
+btrfs-control,btrfs-progs https://github.com/kdave/btrfs-progs
+capi20,mISDNuser https://github.com/ISDN4Linux/mISDNuser
+controlC#,alsa-utils https://github.com/alsa-project/alsa-utils
+fd#,fdutils http://github.com/lipro-cpm4l/fdutils
+fuse,libfuse https://github.com/libfuse/libfuse sshfs https://github.com/libfuse/sshfs 
+hpet,hpet_example.c (in kernel src code)
+i2c-#,i2c-tools https://github.com/ev3dev/i2c-tools
+kvm,QEMU   libkvm https://github.com/alexpilotti/libkvm 
+loop-control,losetup (in util-linux) https://github.com/util-linux/util-linux 
+loop#,losetup (in util-linux) https://github.com/util-linux/util-linux 
+mISDNtimer,mISDNuser https://github.com/ISDN4Linux/mISDNuser
+nbd#,nbd-server & nbd-client https://github.com/NetworkBlockDevice/nbd 
+nvram,nvram-wakeup  nvramtool https://chromium.googlesource.com/chromiumos/third_party/coreboot/+/firmware-smaug-7132.B/util/nvramtool?autodive=0%2F%2F
+ppp,pppd https://github.com/ppp-project/ppp
+ptmx,script/scriptreplay in util-linux https://github.com/util-linux/util-linux 
+qat_adf_ctl,qatlib https://github.com/intel/qatlib
+rfkill,rfkill https://git.sipsolutions.net/rfkill.git 
+rtc#,hwclock in util-linux https://github.com/util-linux/util-linux 
+sg#,sg3_utils https://github.com/doug-gilbert/sg3_utils 
+snapshot,uswsusp https://git.kernel.org/pub/scm/linux/kernel/git/rafael/suspend-utils.git 
+sr#,cddaparanoia https://www.xiph.org/paranoia/down.html eject in util-linux
+timer,alsa-utils https://github.com/alsa-project/alsa-utils
+udmabuf,test cases in kernel directory
+uinput,evemu-tools https://launchpad.net/ubuntu/+source/evemu/2.7.0-3
+usbmon#,"Wireshark, tcpdump, libpcap"
+vhost-net,QEMU
+vhost-vsock,QEMU
+vmci,open-vm-tools https://github.com/vmware/open-vm-tools 
+vsock,socat-vsock https://github.com/stefano-garzarella/socat-vsock nc-vsock https://github.com/stefanha/nc-vsock

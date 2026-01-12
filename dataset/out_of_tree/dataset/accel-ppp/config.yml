@@ -1,0 +1,7 @@
+project: accel-ppp
+type: out_of_tree
+description: accel-ppp's ipoe kernel module accelerates PPPoE/L2TP access concentrator data paths with high-performance in-kernel forwarding.
+kernel_path: /path/to/linux-6.8/vmlinux
+bzImage_path: /path/to/linux-6.8/arch/x86/boot/bzImage
+subsystem_path: /path/to/accel-ppp/drivers/ipoe
+util_path: /path/to/accel-ppp/accel-pppd

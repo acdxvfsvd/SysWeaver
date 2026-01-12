@@ -1,0 +1,16 @@
+Latest:
+------
+ For even more detail, use "git log" or visit https://github.com/LINBIT/drbd/commits/master.
+
+9.3.0-rc.1 (api:genl2/proto:86-101,118-123/transport:19)
+--------
+ * was forked off between 9.2.12 and 9.2.13
+ * Implemented resync without replication and made it the default; the
+   previous (drbd-9.2 and earlier) behavior is still available via a
+   config option. With that, the resync operation begins with
+   mirroring of application writes disabled, and it performs multiple
+   resync passes, clearing bits in the bitmap. It enables application
+   write mirroring when the resync is nearly complete. That reduces
+   the I/O load during resync, and in most cases, it reduces resync
+   time.
+ * Dropped support for RHEL7 and support for kernels older than 3.10.

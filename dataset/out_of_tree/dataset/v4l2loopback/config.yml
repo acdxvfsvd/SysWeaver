@@ -1,0 +1,7 @@
+project: v4l2loopback
+type: out_of_tree
+description: The v4l2loopback driver is a kernel module that allows you to create a virtual video device that can be used as a video source or sink.
+kernel_path: /path/to/linux-6.8/vmlinux
+bzImage_path: /path/to/linux-6.8/arch/x86/boot/bzImage
+subsystem_path: /path/to/v4l2loopback
+util_path: /path/to/v4l2loopback/utils

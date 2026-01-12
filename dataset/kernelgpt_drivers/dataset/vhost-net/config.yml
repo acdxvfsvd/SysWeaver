@@ -1,0 +1,8 @@
+project: vhost-net
+type: in_tree
+description: aufs is a kernel module that provides a filesystem that allows you to mount multiple filesystems on top of each other.
+kernel_path: /path/to/linux-6.8/vmlinux
+bzImage_path: /path/to/linux-6.8/arch/x86/boot/bzImage
+subsystem_path: /path/to/linux-6.8/drivers/vhost
+util_path: /path/to/kernel_utils/qemu-9.2.4
+additional_constraint: "please focus on the device node of /dev/vhost-net, and exclude other devices"

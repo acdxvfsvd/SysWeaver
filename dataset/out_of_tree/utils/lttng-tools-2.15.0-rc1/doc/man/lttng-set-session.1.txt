@@ -1,0 +1,49 @@
+lttng-set-session(1)
+====================
+:revdate: 14 June 2021
+
+
+NAME
+----
+lttng-set-session - Set the current LTTng recording session
+
+
+SYNOPSIS
+--------
+[verse]
+*lttng* ['linkgenoptions:(GENERAL OPTIONS)'] *set-session* 'SESSION'
+
+
+DESCRIPTION
+-----------
+The `lttng set-session` command sets the current recording session of your
+Unix user to the recording session named 'SESSION'.
+
+See man:lttng-concepts(7) to learn more about the current recording
+session.
+
+The `set-session` command effectively updates the `$LTTNG_HOME/.lttngrc`
+file.
+
+List the recording sessions of your Unix user, or of all users if
+your Unix user is `root`, within the connected session daemon with the
+man:lttng-list(1) command.
+
+
+include::common-lttng-cmd-options-head.txt[]
+
+
+include::common-lttng-cmd-help-options.txt[]
+
+
+include::common-lttng-cmd-after-options.txt[]
+
+
+include::common-footer.txt[]
+
+
+SEE ALSO
+--------
+man:lttng(1),
+man:lttng-create(1),
+man:lttng-concepts(7)

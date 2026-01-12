@@ -1,0 +1,7 @@
+project: ksmbd
+type: out_of_tree
+description: ksmbd is a Linux kernel module that implements the SMB/CIFS (Windows file sharing) protocol directly in the kernel for high-performance file serving.
+kernel_path: /path/to/linux-6.8-copy-disable-ksmbd/vmlinux
+bzImage_path: /path/to/linux-6.8-copy-disable-ksmbd/arch/x86/boot/bzImage
+subsystem_path: /path/to/ksmbd
+util_path: /path/to/ksmbd-tools

@@ -1,0 +1,7 @@
+project: jool
+type: out_of_tree
+description: Jool provides kernel NAT64 and SIIT translation via netfilter hooks with netlink-managed configuration for IPv4/IPv6 interop.
+kernel_path: /path/to/linux-6.8/vmlinux
+bzImage_path: /path/to/linux-6.8/arch/x86/boot/bzImage
+subsystem_path: /path/to/jool-4.1.14
+util_path: /path/to/jool-4.1.14/usr

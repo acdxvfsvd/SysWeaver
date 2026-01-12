@@ -1,0 +1,11 @@
+initial_state_done
+resource_create
+device_create diskless 1
+connection_create
+peer_device_create diskless 1
+path_create
+device_change
+path_change_established
+connection_change_connection
+peer_device_change_replication
+resource_change_role

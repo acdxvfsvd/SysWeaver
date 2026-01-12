@@ -1,0 +1,7 @@
+/Makefile
+/drbd_buildtag.h
+/drbd_buildtag.c
+/drbdadm-84
+/drbdadm_scanner.c
+/drbdsetup-84
+/*.d

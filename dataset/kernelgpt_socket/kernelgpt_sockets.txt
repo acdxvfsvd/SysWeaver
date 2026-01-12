@@ -1,0 +1,10 @@
+caif_stream
+l2tp_ip6
+llc_ui
+mptcp
+packet
+phonet_dgram
+pppol2tp
+rds
+rfcomm_sock
+sco_sock

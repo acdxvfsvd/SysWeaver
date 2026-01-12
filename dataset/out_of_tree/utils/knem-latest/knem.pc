@@ -1,0 +1,9 @@
+prefix = /opt/knem
+exec_prefix = ${prefix}
+libdir = ${exec_prefix}/lib
+includedir = ${prefix}/include
+
+Name: knem
+Description: High-performance intra-node MPI communication for large messages
+Version: 1.1.4.90
+Cflags: -I${includedir} 

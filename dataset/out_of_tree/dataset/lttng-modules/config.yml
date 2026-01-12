@@ -1,0 +1,7 @@
+project: lttng-modules
+type: out_of_tree
+description: LTTng kernel instrumentation adds tracepoints, kprobes, and syscall hooks with lock-free ring buffers for streaming events to userspace tracers.
+kernel_path: /path/to/linux-6.8-kprobe/vmlinux
+bzImage_path: /path/to/linux-6.8-kprobe/arch/x86/boot/bzImage
+subsystem_path: /path/to/lttng-modules
+util_path: /path/to/lttng-tools-2.15.0-rc1
